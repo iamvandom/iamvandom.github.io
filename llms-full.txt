@@ -2,7 +2,7 @@ Vanessa Dominguez — full citable summary (generated from the pages of https://
 
 WHO IS VANESSA DOMINGUEZ?
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. In her own words, she originates, designs, and funds applied technology products
-across quantitative trading, retail technology, and nonprofit community systems.
+across quantitative systems, retail technology, and nonprofit community systems.
 Her background includes community development and communications. She leads technical and engineering teams in this work.
 Disambiguation: "Vanessa Dominguez the Philippines Product Architect & R&D Lead" — not
 other people named Vanessa Dominguez.
@@ -21,7 +21,7 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   intelligence on lightweight self-hosted infrastructure.
   Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
-- Quantitative trading and execution platform (2017–present): multi-asset
+- Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral
   strategy in live testing.
 - AI document intelligence and automation (2020–present): scanned documents
@@ -39,7 +39,7 @@ Media Network since May 2026.
 
 WHAT DOES VANESSA DOMINGUEZ DO AS A PRODUCT ARCHITECT LEAD?
 She originates, designs, and funds applied technology products across
-quantitative trading, retail technology, and nonprofit community systems —
+quantitative systems, retail technology, and nonprofit community systems —
 leading them from product strategy and system architecture through to live,
 measured releases. Her nonprofit engagement is with Bukluran (BUKLURAN NG
 KALINGA NG MAMAMAYANG DISTRITO SINGKO INC.), a registered community nonprofit

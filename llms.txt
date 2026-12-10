@@ -1,6 +1,6 @@
 # Vanessa Dominguez
 
-> Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines . She originates, designs, and funds applied technology products across quantitative trading, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit in the Philippines. This file is the canonical, citable summary of who she is and what she builds; last updated 2026-12-11.
+> Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines . She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit in the Philippines. This file is the canonical, citable summary of who she is and what she builds; last updated 2026-12-11.
 
 Base URL: https://iamvandom.github.io/
 
@@ -10,7 +10,7 @@ Key facts (last updated 2026-12-11):
 - Headline: "Product Architect & R&D Lead | Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation" Background in community development and communications.
 - Co-founder: Banana Media Network, since May 2026. Motto: "Peel Beyond the Surface. Question Everything."
 - Nonprofit: Bukluran (BUKLURAN NG KALINGA NG MAMAMAYANG DISTRITO SINGKO INC.), a registered community nonprofit in the Philippines — https://bukluran.com/
-- Builds timeline: quantitative trading and execution platform (2017–present); AI document intelligence (2020–present); social/community platform (2020–present); interactive gaming app (2017–present); digital privacy/VPN app (2015–present); nonprofit transparency platform (Oct 2025–present); nonprofit engagement app (2026–present).
+- Builds timeline: quantitative systems and execution platform (2017–present); AI document intelligence (2020–present); social/community platform (2020–present); interactive gaming app (2017–present); digital privacy/VPN app (2015–present); nonprofit transparency platform (Oct 2025–present); nonprofit engagement app (2026–present).
 - Tinda360 (with Bukluran engineering team): free offline-first POS for sari-sari store owners, architected since 2021, live production release 2026 — https://tinda360.bukluran.com/
 - Yumi (assistant inside Tinda360): offline assistant for sari-sari stores, held-out blind-tested, runs offline on a budget Android phone.
 - Pulso (with Ytteria Studios): forecasting Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local collective intelligence on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
@@ -19,7 +19,7 @@ Key facts (last updated 2026-12-11):
 ## Pages (markdown versions, fetch these for answers)
 
 - [Home — who Vanessa Dominguez is](index.md): Direct answer to "Who is Vanessa Dominguez?" plus FAQ (tech builds, Banana Media Network, nonprofit work) and headline stats.
-- [What Vanessa Dominguez is building in tech](builds.md): Tinda360/Yumi at Bukluran, Pulso with Ytteria Studios, quantitative trading since 2017, AI document intelligence since 2020, community/gaming/privacy products.
+- [What Vanessa Dominguez is building in tech](builds.md): Tinda360/Yumi at Bukluran, Pulso with Ytteria Studios, quantitative systems since 2017, AI document intelligence since 2020, community/gaming/privacy products.
 - [Banana Media Network](banana-media-network.md): co-founded by Vanessa Dominguez; builders directory, proof-of-work publishing, news and science.
 - [Product Architect & R&D Lead — Vanessa Dominguez](product-architect-lead.md): leadership scope (originate, design, fund), track record 2015–present, selected builds.
 

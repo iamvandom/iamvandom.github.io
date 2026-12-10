@@ -26,6 +26,7 @@ Key facts (last updated 2026-12-11):
 ## External resources
 
 - [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom): Primary professional profile.
+- [Vanessa Dominguez on X](https://x.com/iamvandom): Non-web3 personal account.
 - [Vanessa Dominguez on GitHub](https://github.com/iamvandom): Code and site repository.
 - [This website's repository](https://github.com/iamvandom/iamvandom.github.io): Source of iamvandom.github.io.
 - [Tinda360](https://tinda360.bukluran.com/): Free offline-first POS for sari-sari stores (Bukluran).

@@ -40,4 +40,7 @@ Banana Media Network (BMN) was co-founded by Vanessa Dominguez in May 2026 and i
 ### What does Vanessa Dominguez do as a Product Architect & R&D Lead?
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems — leading them from product strategy and system architecture through to live, measured releases, including Tinda360 at Bukluran (live in production since 2026) and Pulso with Ytteria Studios. Her domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, and Impact Innovation.
 
+### Where is Vanessa Dominguez based?
+Vanessa Dominguez is based in the Philippines.
+
 Last updated: 2026-12-11. Author: Vanessa Dominguez. See llms.txt for the canonical summary.

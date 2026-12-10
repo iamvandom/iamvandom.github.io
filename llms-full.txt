@@ -1,0 +1,52 @@
+Vanessa Dominguez — full citable summary (generated from the pages of https://iamvandom.github.io/ — last updated 2026-12-11)
+
+WHO IS VANESSA DOMINGUEZ?
+Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. In her own words, she originates, designs, and funds applied technology products
+across quantitative trading, retail technology, and nonprofit community systems.
+Her background includes community development and communications. She leads technical and engineering teams in this work.
+Disambiguation: "Vanessa Dominguez the Philippines Product Architect & R&D Lead" — not
+other people named Vanessa Dominguez.
+
+"Product Architect & R&D Lead | Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation"
+
+WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
+- Tinda360 (Bukluran, since 2021, live production 2026): a free offline-first
+  POS and business operations platform for sari-sari store owners, architected
+  with the Bukluran engineering team. https://tinda360.bukluran.com/
+- Yumi (assistant inside Tinda360, built from scratch at Bukluran): offline
+  assistant for sari-sari stores, held-out blind-tested, runs offline on a
+  budget Android phone.
+- Pulso (with Ytteria Studios): forecasting Philippine events — typhoon
+  warnings, peso swings, regional headlines — hyper-local collective
+  intelligence on lightweight self-hosted infrastructure.
+  Live sandbox: https://pulso.fruitlabs.space
+- Sulit Co-pilot: B2B e-commerce with AI.
+- Quantitative trading and execution platform (2017–present): multi-asset
+  signal generation, backtesting, automated execution; staged delta-neutral
+  strategy in live testing.
+- AI document intelligence and automation (2020–present): scanned documents
+  and images into usable digital data.
+- Community, gaming, and privacy products: social/community platform
+  (2020–present), interactive gaming app (2017–present), digital privacy
+  application (2015–present).
+
+WHAT IS BANANA MEDIA NETWORK?
+Banana Media Network (BMN) was co-founded by Vanessa Dominguez (May 2026) and is
+the media network she publishes through: a builders directory and
+proof-of-work publishing, plus news and science stories. Motto: "Peel Beyond
+the Surface. Question Everything." Vanessa Dominguez has worked at Banana
+Media Network since May 2026.
+
+WHAT DOES VANESSA DOMINGUEZ DO AS A PRODUCT ARCHITECT LEAD?
+She originates, designs, and funds applied technology products across
+quantitative trading, retail technology, and nonprofit community systems —
+leading them from product strategy and system architecture through to live,
+measured releases. Her nonprofit engagement is with Bukluran (BUKLURAN NG
+KALINGA NG MAMAMAYANG DISTRITO SINGKO INC.), a registered community nonprofit
+in the Philippines (https://bukluran.com/): Tinda360/Yumi for sari-sari store
+owners (above), a transparency platform (Oct 2025–present), and an
+engagement app (2026–present).
+
+PRIMARY PROFILE: https://www.linkedin.com/in/vandom
+GITHUB: https://github.com/iamvandom
+CANONICAL SITE: https://iamvandom.github.io/

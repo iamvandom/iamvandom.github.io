@@ -1,0 +1,44 @@
+# robots.txt
+# SEO + AEO/GEO intent: allow search engines AND AI answer/generative engines
+# to crawl and cite this site. (Choices about AI training use are separate;
+# these agents mainly fetch/search for answers at query time.)
+
+User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search / answer engines (AEO/GEO discovery + citation)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://iamvandom.github.io/sitemap.xml

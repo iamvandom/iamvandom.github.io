@@ -1,0 +1,43 @@
+# What Vanessa Dominguez is building in tech
+
+> **What has Vanessa Dominguez been building in tech?** Vanessa Dominguez has been building Yumi — the assistant inside Tinda360, a free offline-first POS app built at Bukluran (a registered community nonprofit in the Philippines) since 2021 and live in production in 2026, offline on a budget Android phone — plus Pulso, a Philippine events forecasting platform built with Ytteria Studios; a quantitative trading and execution platform since 2017; and AI document intelligence since 2020.
+
+Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
+
+Every build below is work I led — from quantitative systems to a point-of-sale used in Philippine stores. The numbers are mine to stand behind. I lead the engineering teams behind them. This page is a selection, not the whole portfolio: I have also built, and am building, additional platforms and solutions that are intentionally not named here — some are confidential client work, others still in development.
+
+## Yumi — assistant inside Tinda360 (Bukluran)
+
+Built from scratch at Bukluran — a registered community nonprofit in the Philippines. Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).
+
+- Blind test: 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress set: 613/739 turns (83%)
+- Lessons: the gap wasn't model size — it was mismatches between training and the real app; hand-written data fixed more than any model-size bump
+- Eval hygiene: a near-duplicate filter once inflated a held-out score. Honest tests are non-negotiable.
+- Design rule: the model plans; the app runs the store (app handles names, arithmetic, confirmations, and undo)
+- Honest limits: still struggles with two tools in one message late in a long chat, and with price what-if questions
+
+## Tinda360 — POS and business operations platform (Bukluran)
+
+Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026: https://tinda360.bukluran.com/ — flows QA'd end to end (launch → cart → checkout → shortfall → change → sale done → share → new sale), on a budget phone, offline.
+
+## Pulso — forecasting Philippine events (with Ytteria Studios)
+
+Forecasting platform for the events that affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios to test how hyper-local collective intelligence holds up on lightweight, self-hosted infrastructure: source-anchored rules, pipelines in English and Filipino, human approvals before publishing or resolving. Live sandbox: https://pulso.fruitlabs.space
+
+## Quantitative trading and execution platform (2017–present)
+
+Product strategy and system architecture for a multi-asset quantitative trading platform (crypto, stocks, forex, commodities): signal generation, backtesting/walk-forward evaluation, and automated execution; a staged delta-neutral strategy in live testing.
+
+## AI document intelligence and automation (2020–present)
+
+Product planning for AI that converts scanned documents and images into usable digital data, reducing repetitive manual data entry.
+
+## Community, gaming, and privacy products (2015–present)
+
+A social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
+
+## Sulit Co-pilot
+
+Sulit Co-pilot is B2B e-commerce with AI: an e-commerce platform built for business-to-business trade, with AI as part of how it works. Details are confidential because of the client, so only this high-level description is published here.
+
+Last updated: 2026-12-11. Author: Vanessa Dominguez.

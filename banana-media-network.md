@@ -11,7 +11,7 @@ BMN's publishing principle: show the artifact. A builders directory lists who bu
 ## How BMN connects to the work
 
 - Builders directory — BMN's directory of builders and what they ship.
-- Proof-of-work publishing — build logs with numbers attached (e.g. Yumi's blind-test results).
+- Proof-of-work publishing — builders submit their work with evidence attached — screenshots, demos, test results, and working links — in BMN's [Builders section](https://bananamedianetwork.com/builders/), so readers can inspect what was built instead of taking claims on faith.
 - News and science publishing — BMN stories on science and current affairs, from blockchain policy to cancer research, published for Filipino readers.
 
 ## Selected writing

@@ -11,7 +11,7 @@ BMN's publishing principle: show the artifact. A builders directory lists who bu
 ## How BMN connects to the work
 
 - Builders directory & proof-of-work publishing — builders submit their current work to BMN's [Builders section](https://bananamedianetwork.com/builders/), with screenshots, demos, test results, and working links attached.
-- News, science, and civic coverage — BMN publishes stories on science and current affairs for Filipino readers; selected articles by Vanessa Dominguez are below.
+- News, science, and civic coverage — BMN publishes stories on science and current affairs for Southeast Asian readers; selected articles by Vanessa Dominguez are below.
 
 ## Selected writing
 

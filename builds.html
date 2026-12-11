@@ -65,6 +65,22 @@
     <span class="tag">Yumi R21 · Flagship</span>
     <h2>Yumi — little AI for the sari-sari store</h2>
     <p>Built from scratch at <a href="https://bukluran.com/">Bukluran</a> — a registered community nonprofit in the Philippines. Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).</p>
+  <svg class="diagram" viewBox="0 0 720 140" role="img" aria-labelledby="yumi-title">
+    <title id="yumi-title">Yumi flow: conversation, model drafts the action, app confirms and records it</title>
+    <defs><marker id="arr-yumi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23448d"/></marker></defs>
+    <rect x="10" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="110" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Conversation</text>
+    <text x="110" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">in any register</text>
+    <rect x="260" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="360" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Model drafts</text>
+    <text x="360" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">plans the action</text>
+    <rect x="510" y="35" width="200" height="70" fill="#00253e" stroke="#00253e"/>
+    <text x="610" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#ffffff">App records</text>
+    <text x="610" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#9db9dd">confirms, then writes</text>
+    <line x1="210" y1="70" x2="255" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-yumi)"/>
+    <line x1="460" y1="70" x2="505" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-yumi)"/>
+  </svg>
+
     <table>
       <tr><th scope="row">Blind test</th><td>788/900 (clearing 113/150 on all six tests); second, harder whole-conversation test: 613/739; phone engine matches the reference engine on 233/233 cases</td></tr>
     </table>
@@ -77,6 +93,22 @@
     <span class="tag">Pulso</span>
     <h2>Pulso — forecasting Philippine events</h2>
     <p>Pulso is a forecasting platform for the events that actually affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios over recent months. It tests how hyper-local collective intelligence holds up with source-anchored rules, deterministic pipelines in English and Filipino, and human approvals before publishing or resolving. Live sandbox: <a href="https://pulso.fruitlabs.space">pulso.fruitlabs.space</a>.</p>
+  <svg class="diagram" viewBox="0 0 720 140" role="img" aria-labelledby="pulso-title">
+    <title id="pulso-title">Pulso flow: signals gathered, rules applied with human approvals, probabilities published</title>
+    <defs><marker id="arr-pulso" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23448d"/></marker></defs>
+    <rect x="10" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="110" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Signals</text>
+    <text x="110" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">named public feeds</text>
+    <rect x="260" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="360" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Rules applied</text>
+    <text x="360" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">human approvals</text>
+    <rect x="510" y="35" width="200" height="70" fill="#00253e" stroke="#00253e"/>
+    <text x="610" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#ffffff">Probabilities</text>
+    <text x="610" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#9db9dd">published</text>
+    <line x1="210" y1="70" x2="255" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-pulso)"/>
+    <line x1="460" y1="70" x2="505" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-pulso)"/>
+  </svg>
+
   </article>
 
   <article id="tinda360" class="card">
@@ -85,6 +117,22 @@
     <p>Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026 (<a href="https://tinda360.bukluran.com/">tinda360.bukluran.com</a>). Flows QA&rsquo;d step by step: launch → cart → checkout → shortfall (with and
     without keyboard) → change → sale done → share → new sale. Half the grind isn&rsquo;t the
     feature — it&rsquo;s making evaluations finish fast: the full blind test now runs in minutes instead of hours.</p>
+  <svg class="diagram" viewBox="0 0 720 140" role="img" aria-labelledby="tinda-title">
+    <title id="tinda-title">Tinda360 flow: browse and cart, checkout, sale complete</title>
+    <defs><marker id="arr-tinda" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23448d"/></marker></defs>
+    <rect x="10" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="110" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Browse &amp; cart</text>
+    <text x="110" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">tap to add</text>
+    <rect x="260" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="360" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Checkout</text>
+    <text x="360" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">payment &amp; change</text>
+    <rect x="510" y="35" width="200" height="70" fill="#00253e" stroke="#00253e"/>
+    <text x="610" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#ffffff">Sale complete</text>
+    <text x="610" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#9db9dd">receipt shared</text>
+    <line x1="210" y1="70" x2="255" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-tinda)"/>
+    <line x1="460" y1="70" x2="505" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-tinda)"/>
+  </svg>
+
   </article>
 
   <article id="sulit" class="card">
@@ -121,6 +169,22 @@
     <span class="tag">AI document intelligence</span>
     <h2>Document intelligence and automation</h2>
     <p>Since 2020, leading product planning for AI that converts scanned documents and images into usable digital data — reducing repetitive manual data entry for everyday operations.</p>
+  <svg class="diagram" viewBox="0 0 720 140" role="img" aria-labelledby="docai-title">
+    <title id="docai-title">Document intelligence flow: scanned documents, extraction, usable data</title>
+    <defs><marker id="arr-docai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23448d"/></marker></defs>
+    <rect x="10" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="110" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Scanned documents</text>
+    <text x="110" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">images in</text>
+    <rect x="260" y="35" width="200" height="70" fill="#f7f5f0" stroke="#00253e"/>
+    <text x="360" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#141310">Extraction</text>
+    <text x="360" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#6f6a5e">data captured</text>
+    <rect x="510" y="35" width="200" height="70" fill="#00253e" stroke="#00253e"/>
+    <text x="610" y="65" text-anchor="middle" font-size="17" font-family="Georgia,serif" fill="#ffffff">Usable data</text>
+    <text x="610" y="88" text-anchor="middle" font-size="12" font-family="Helvetica,Arial,sans-serif" fill="#9db9dd">ready to use</text>
+    <line x1="210" y1="70" x2="255" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-docai)"/>
+    <line x1="460" y1="70" x2="505" y2="70" stroke="#23448d" stroke-width="2" marker-end="url(#arr-docai)"/>
+  </svg>
+
   </article>
 
   <article id="community" class="card">

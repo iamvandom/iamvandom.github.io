@@ -10,6 +10,8 @@ Every build below is work I led — from quantitative systems to a point-of-sale
 
 Built from scratch at [Bukluran](https://bukluran.com/) — a registered community nonprofit in the Philippines. Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).
 
+Flow: Conversation → Model drafts → App records (confirms, then writes).
+
 - Blind test: 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress set: 613/739 turns (83%)
 - Lessons: the gap wasn't model size — it was mismatches between training and the real app; hand-written data fixed more than any model-size bump
 - Eval hygiene: a near-duplicate filter once inflated a held-out score. Honest tests are non-negotiable.
@@ -20,11 +22,15 @@ Built from scratch at [Bukluran](https://bukluran.com/) — a registered communi
 
 Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026: https://tinda360.bukluran.com/ — flows QA'd end to end (launch → cart → checkout → shortfall → change → sale done → share → new sale), on a budget phone, offline.
 
+Flow: Browse & cart → Checkout → Sale complete.
+
 
 
 ## Pulso — forecasting Philippine events (with Ytteria Studios)
 
 Forecasting platform for the events that affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios to test how hyper-local collective intelligence holds up on lightweight, self-hosted infrastructure: source-anchored rules, pipelines in English and Filipino, human approvals before publishing or resolving. Live sandbox: https://pulso.fruitlabs.space
+
+Flow: Signals → Rules applied (human approvals) → Probabilities published.
 
 ## Quantitative systems and execution platform (2017–present)
 
@@ -33,6 +39,8 @@ Product strategy and system architecture for a multi-asset quantitative systems 
 ## AI document intelligence and automation (2020–present)
 
 Product planning for AI that converts scanned documents and images into usable digital data, reducing repetitive manual data entry.
+
+Flow: Scanned documents → Extraction → Usable data.
 
 ## Community, gaming, and privacy products (2015–present)
 

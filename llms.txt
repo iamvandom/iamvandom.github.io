@@ -29,6 +29,7 @@ Key facts (last updated 2026-12-11):
 - [Vanessa Dominguez on X](https://x.com/iamvandom): Non-web3 personal account.
 - [Vanessa Dominguez on GitHub](https://github.com/iamvandom): Code and site repository.
 - [This website's repository](https://github.com/iamvandom/iamvandom.github.io): Source of iamvandom.github.io.
+- [Vanessa Dominguez on Banana Media Network](https://bananamedianetwork.com/author/vanessa/): Articles by Vanessa Dominguez, co-founder of Banana Media Network.
 - [Tinda360](https://tinda360.bukluran.com/): Free offline-first POS for sari-sari stores (Bukluran).
 - [Pulso sandbox](https://pulso.fruitlabs.space): Philippine events forecasting sandbox (with Ytteria Studios).
 - [Bukluran](https://bukluran.com/): Registered community nonprofit, Philippines.

@@ -14,6 +14,15 @@ BMN's publishing principle: show the artifact. A builders directory lists who bu
 - Proof-of-work publishing — build logs with numbers attached (e.g. Yumi's blind-test results).
 - News and science publishing — BMN stories on science and current affairs, from blockchain policy to cancer research, published for Filipino readers.
 
+## Selected writing
+
+Articles by Vanessa Dominguez on Banana Media Network — full archive: https://bananamedianetwork.com/author/vanessa/
+
+- [Over 8,200 Apps Wiped From Google and Apple](https://bananamedianetwork.com/over-8-200-apps-wiped-from-google-and-apple/)
+- [Proof of Work Over Pitch Decks](https://bananamedianetwork.com/proof-of-work-over-pitch-decks/)
+- [Top 10 AI-Native Startups in Southeast Asia by Verified Funding](https://bananamedianetwork.com/top-10-ai-native-startups-southeast-asia/)
+- [CADENA Passed the Senate. Why Has It Not Reached the House Floor?](https://bananamedianetwork.com/cadena-passed-the-senate-why-has-it-not-reached-the-house-floor/)
+
 ## Vanessa Dominguez and Banana Media Network
 
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She co-founded Banana Media Network in May 2026, and she publishes her technology work through it alongside her builds (see builds.md).

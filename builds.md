@@ -8,7 +8,7 @@ Every build below is work I led — from quantitative systems to a point-of-sale
 
 ## Yumi — assistant inside Tinda360 (Bukluran)
 
-Built from scratch at [Bukluran](https://bukluran.com/) — a registered community nonprofit in the Philippines (where Vanessa Dominguez serves as Treasurer). Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).
+Built from scratch at [Bukluran](https://bukluran.com/) — a registered community nonprofit in the Philippines. Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).
 
 - Blind test: 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress set: 613/739 turns (83%)
 - Lessons: the gap wasn't model size — it was mismatches between training and the real app; hand-written data fixed more than any model-size bump

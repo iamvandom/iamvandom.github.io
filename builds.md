@@ -20,6 +20,10 @@ Built from scratch at [Bukluran](https://bukluran.com/) — a registered communi
 
 Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026: https://tinda360.bukluran.com/ — flows QA'd end to end (launch → cart → checkout → shortfall → change → sale done → share → new sale), on a budget phone, offline.
 
+![Tinda360 point-of-sale home screen on a phone, listing sample sari-sari store products](assets/img/tinda360-pos.png)
+
+![Tinda360 sale complete screen showing a completed test sale](assets/img/tinda360-sale-complete.png)
+
 ## Pulso — forecasting Philippine events (with Ytteria Studios)
 
 Forecasting platform for the events that affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios to test how hyper-local collective intelligence holds up on lightweight, self-hosted infrastructure: source-anchored rules, pipelines in English and Filipino, human approvals before publishing or resolving. Live sandbox: https://pulso.fruitlabs.space

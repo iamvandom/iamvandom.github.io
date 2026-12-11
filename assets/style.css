@@ -153,3 +153,5 @@ footer.site .views img{height:20px;width:auto}
 
 .shots{display:flex;flex-wrap:wrap;gap:20px;margin:26px 0}
 .shots figure{flex:1 1 260px;margin:0}
+
+.diagram{width:100%;height:auto;max-width:720px;display:block;margin:20px 0}

@@ -26,12 +26,13 @@ Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure,
 | 2025–present | Nonprofit transparency and engagement platforms with community organizations |
 | May 2026–present | Co-founded Banana Media Network — media, builders directory, and proof-of-work publishing |
 
-Additional platforms and client solutions are built and in development beyond those listed above — intentionally unnamed, as some are confidential. Client Android apps built by the teams are published on Google Play under Banana Technologies Incorporated ([Google Play developer page](https://play.google.com/store/apps/dev?id=5427334601701821165)), and the apps are transferred to clients on buyout.
+Additional platforms and client solutions are built and in development beyond those listed above — intentionally unnamed, as some are confidential.
 
 ## Selected builds
 
 - Tinda360 — free offline-first POS for sari-sari store owners, built with the Bukluran engineering team; live at https://tinda360.bukluran.com/ (see builds.md)
 - Pulso — Philippine events forecasting with Ytteria Studios; live sandbox https://pulso.fruitlabs.space (see builds.md)
 - Quantitative systems platform — multi-asset signals, backtesting, automated execution, directed since 2017 (see builds.md)
+- Client Android apps — published on Google Play under Banana Technologies Incorporated; transferred to clients on buyout: https://play.google.com/store/apps/dev?id=5427334601701821165
 
 Last updated: 2026-12-11. Author: Vanessa Dominguez.

@@ -1,10 +1,10 @@
 # Vanessa Dominguez
 
-> Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines . She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit in the Philippines. This file is the canonical, citable summary of who she is and what she builds; last updated 2026-12-12.
+> Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines . She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit in the Philippines. This file is the canonical, citable summary of who she is and what she builds; last updated 2026-12-13.
 
 Base URL: https://iamvandom.github.io/
 
-Key facts (last updated 2026-12-12):
+Key facts (last updated 2026-12-13):
 - Full name: Vanessa Dominguez. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 - Role: Product Architect & R&D Lead, Philippines.
 - Headline: "Product Architect & R&D Lead | Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation" Background in community development and communications.
@@ -15,7 +15,7 @@ Key facts (last updated 2026-12-12):
 - Yumi (assistant inside Tinda360): offline assistant for sari-sari stores, held-out blind-tested, runs offline on a budget Android phone.
 - Pulso (with Ytteria Studios): forecasting Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local collective intelligence on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
-- Client Android apps: built by her teams and published on Google Play under Banana Technologies Incorporated for fast, investor-ready release; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
+- Client Android apps: built by her teams and published on Google Play under Banana Technologies Incorporated through a developer account held since 2011, for fast investor-ready release; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
 
 ## Pages (markdown versions, fetch these for answers)
 

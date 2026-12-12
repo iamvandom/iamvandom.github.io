@@ -30,9 +30,6 @@ Additional platforms and client solutions are built and in development beyond th
 
 ## Selected builds
 
-- Tinda360 — free offline-first POS for sari-sari store owners, built with the Bukluran engineering team; live at https://tinda360.bukluran.com/ (see builds.md)
-- Pulso — Philippine events forecasting with Ytteria Studios; live sandbox https://pulso.fruitlabs.space (see builds.md)
-- Quantitative systems platform — multi-asset signals, backtesting, automated execution, directed since 2017 (see builds.md)
-- Client Android apps — published on Google Play under Banana Technologies Incorporated; transferred to clients on buyout: https://play.google.com/store/apps/dev?id=5427334601701821165
+Selected builds are documented on [Tech Builds](builds.html): [Tinda360](builds.html#tinda360), [Pulso](builds.html#pulso), [quantitative systems](builds.html#quant), and [client Android apps published on Google Play](builds.html#google-play).
 
-Last updated: 2026-12-12. Author: Vanessa Dominguez.
+Last updated: 2026-12-13. Author: Vanessa Dominguez.

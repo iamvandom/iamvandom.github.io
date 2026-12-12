@@ -1,4 +1,4 @@
-Vanessa Dominguez — full citable summary (generated from the pages of https://iamvandom.github.io/ — last updated 2026-12-12)
+Vanessa Dominguez — full citable summary (generated from the pages of https://iamvandom.github.io/ — last updated 2026-12-13)
 
 WHO IS VANESSA DOMINGUEZ?
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. In her own words, she originates, designs, and funds applied technology products
@@ -22,7 +22,7 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps (published on Google Play under Banana Technologies
-  Incorporated): built by her teams for fast, investor-ready release; the apps
+  Incorporated through a developer account held since 2011): built by her teams for fast, investor-ready release; the apps
   are transferred to clients on buyout.
   https://play.google.com/store/apps/dev?id=5427334601701821165
 - Quantitative systems and execution platform (2017–present): multi-asset

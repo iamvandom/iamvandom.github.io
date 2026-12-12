@@ -34,7 +34,7 @@ Flow: Signals → Rules applied (human approvals) → Probabilities published.
 
 ## Client Android apps — published on Google Play
 
-Android apps built by my teams for clients, published under Banana Technologies Incorporated through a developer account held since 2011, for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). The apps are transferred to the client when they buy them out.
+Android apps built by my teams for clients, published under Banana Technologies Incorporated for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). Apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work. The apps are transferred to the client when they buy them out.
 
 Flow: Client app (built by teams) → Google Play (live listings) → Transferred (on buyout).
 

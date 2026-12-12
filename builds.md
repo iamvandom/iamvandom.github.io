@@ -4,7 +4,7 @@
 
 Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
-Every build below is work I led — from quantitative systems to a point-of-sale used in Philippine stores. The numbers are mine to stand behind. I lead the engineering teams behind them. This page is a selection, not the whole portfolio: I have also built, and am building, additional platforms and solutions that are intentionally not named here — some are confidential client work, others still in development.
+Every build below is work I led — from quantitative systems to a point-of-sale used in Philippine stores. I stand behind the numbers. I lead the engineering teams behind them. This page is a selection, not the whole portfolio: I have also built, and am building, additional platforms and solutions that are intentionally not named here — some are confidential client work, others still in development.
 
 ## Yumi — assistant inside Tinda360 (Bukluran)
 
@@ -20,7 +20,7 @@ Flow: Conversation → Model drafts → App records (confirms, then writes).
 
 ## Tinda360 — POS and business operations platform (Bukluran)
 
-Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026: https://tinda360.bukluran.com/ — flows QA'd end to end (launch → cart → checkout → shortfall → change → sale done → share → new sale), on a budget phone, offline.
+Point-of-sale and business operations platform, architected since 2021 with the Bukluran engineering team and released into live production in 2026: https://tinda360.bukluran.com/ — flows tested end to end (launch → cart → checkout → shortfall → change → sale done → share → new sale), on a budget phone, offline.
 
 Flow: Browse & cart → Checkout → Sale complete.
 
@@ -44,16 +44,16 @@ Product strategy and system architecture for a multi-asset quantitative systems 
 
 ## AI document intelligence and automation (2020–present)
 
-Product planning for AI that converts scanned documents and images into usable digital data, reducing repetitive manual data entry.
+Vanessa Dominguez has led product planning for AI that converts scanned documents and images into usable digital data, reducing repetitive manual data entry.
 
 Flow: Scanned documents → Extraction → Usable data.
 
 ## Sulit Co-pilot
 
-Sulit Co-pilot is B2B e-commerce with AI: an e-commerce platform built for business-to-business trade, with AI as part of how it works. Details are confidential because of the client, so only this high-level description is published here.
+Sulit Co-pilot is a B2B e-commerce platform with AI built in. Details are confidential because of the client, so only this high-level description is published here.
 
 ## Community, gaming, and privacy products (2015–present)
 
-A social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
+Vanessa Dominguez has built a portfolio since 2015: a social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
 
 Last updated: 2026-12-11. Author: Vanessa Dominguez.

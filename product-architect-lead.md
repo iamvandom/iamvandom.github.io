@@ -10,7 +10,7 @@ Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure,
 
 ## Leadership scope
 
-- Originate — find the underserved job (a sari-sari store without reliable internet; a Philippine event no global platform covers; a trading workflow that needs honest backtests)
+- Originate — find the underserved job (a sari-sari store without reliable internet; a Philippine event no global platform covers; a quantitative workflow that needs honest backtests)
 - Design — product strategy, business requirements, and UX/system architecture, with a technical team
 - Fund — applied technology products across quantitative systems, retail, and community systems, carried from prototype to live release
 - Lead — direct technical and engineering teams through product strategy, requirements, and architecture; the teams build, I set direction and standards
@@ -35,4 +35,4 @@ Additional platforms and client solutions are built and in development beyond th
 - Quantitative systems platform — multi-asset signals, backtesting, automated execution, directed since 2017 (see builds.md)
 - Client Android apps — published on Google Play under Banana Technologies Incorporated; transferred to clients on buyout: https://play.google.com/store/apps/dev?id=5427334601701821165
 
-Last updated: 2026-12-11. Author: Vanessa Dominguez.
+Last updated: 2026-12-12. Author: Vanessa Dominguez.

@@ -43,4 +43,4 @@ Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She orig
 ### Where is Vanessa Dominguez based?
 Vanessa Dominguez is based in the Philippines.
 
-Last updated: 2026-12-11. Author: Vanessa Dominguez. See llms.txt for the canonical summary.
+Last updated: 2026-12-12. Author: Vanessa Dominguez. See llms.txt for the canonical summary.

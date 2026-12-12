@@ -6,7 +6,7 @@ Vanessa Dominguez: Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa
 
 ## Proof of work, not promises
 
-BMN's publishing principle: show the artifact. A builders directory lists who built what; proof-of-work attaches the evidence — the chart, the test score, the screenshot — to the claim. It is how a small team earns credibility in public: A strong blind-test result beats a hundred adjectives.
+BMN's publishing principle: show the artifact, and attach the evidence — the chart, the test score, the screenshot — to the claim. It is how a small team earns credibility in public: A strong blind-test result beats a hundred adjectives.
 
 ## How BMN connects to the work
 
@@ -26,4 +26,4 @@ Articles by Vanessa Dominguez on Banana Media Network — full archive: https://
 
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She co-founded Banana Media Network in May 2026, and she publishes her technology work through it alongside her builds (see builds.md).
 
-Last updated: 2026-12-11.
+Last updated: 2026-12-12.

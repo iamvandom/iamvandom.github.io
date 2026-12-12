@@ -6,8 +6,7 @@ Personal website of **Vanessa Dominguez**, a Product Architect & R&D Lead in the
 - LinkedIn: https://www.linkedin.com/in/vandom
 
 **Who is Vanessa Dominguez?** A Product Architect & R&D Lead in the Philippines, who
-originates, designs, and funds applied technology products across quantitative
-trading, retail technology, and nonprofit community systems. She co-founded Banana
+originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana
 Media Network and builds with Bukluran, a registered community nonprofit —
 including Tinda360 and Yumi.
 

@@ -32,6 +32,12 @@ Forecasting platform for the events that affect daily life in the Philippines �
 
 Flow: Signals → Rules applied (human approvals) → Probabilities published.
 
+## Client Android apps — published on Google Play
+
+Android apps built by my teams for clients, published under Banana Technologies Incorporated for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). The apps are transferred to the client when they buy them out.
+
+Flow: Client app (built by teams) → Google Play (live listings) → Transferred (on buyout).
+
 ## Quantitative systems and execution platform (2017–present)
 
 Product strategy and system architecture for a multi-asset quantitative systems platform (crypto, stocks, forex, commodities): signal generation, backtesting/walk-forward evaluation, and automated execution; a staged delta-neutral strategy in live testing.
@@ -42,16 +48,12 @@ Product planning for AI that converts scanned documents and images into usable d
 
 Flow: Scanned documents → Extraction → Usable data.
 
-## Community, gaming, and privacy products (2015–present)
-
-A social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
-
 ## Sulit Co-pilot
 
 Sulit Co-pilot is B2B e-commerce with AI: an e-commerce platform built for business-to-business trade, with AI as part of how it works. Details are confidential because of the client, so only this high-level description is published here.
 
-## Client Android apps — published on Google Play
+## Community, gaming, and privacy products (2015–present)
 
-Android apps built by my teams for clients, published under Banana Technologies Incorporated for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). The apps are transferred to the client when they buy them out.
+A social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
 
 Last updated: 2026-12-11. Author: Vanessa Dominguez.

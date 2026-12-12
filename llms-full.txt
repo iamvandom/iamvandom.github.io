@@ -21,6 +21,10 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   intelligence on lightweight self-hosted infrastructure.
   Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
+- Client Android apps (published on Google Play under Banana Technologies
+  Incorporated): built by her teams for fast, investor-ready release; the apps
+  are transferred to clients on buyout.
+  https://play.google.com/store/apps/dev?id=5427334601701821165
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral
   strategy in live testing.

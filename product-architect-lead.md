@@ -26,7 +26,7 @@ Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure,
 | 2025–present | Nonprofit transparency and engagement platforms with community organizations |
 | May 2026–present | Co-founded Banana Media Network — media, builders directory, and proof-of-work publishing |
 
-Additional platforms and client solutions are built and in development beyond those listed above — intentionally unnamed, as some are confidential.
+Additional platforms and client solutions are built and in development beyond those listed above — intentionally unnamed, as some are confidential. Client Android apps built by the teams are published on Google Play under Banana Technologies Incorporated ([Google Play developer page](https://play.google.com/store/apps/dev?id=5427334601701821165)), and the apps are transferred to clients on buyout.
 
 ## Selected builds
 

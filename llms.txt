@@ -15,6 +15,7 @@ Key facts (last updated 2026-12-11):
 - Yumi (assistant inside Tinda360): offline assistant for sari-sari stores, held-out blind-tested, runs offline on a budget Android phone.
 - Pulso (with Ytteria Studios): forecasting Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local collective intelligence on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
+- Client Android apps: built by her teams and published on Google Play under Banana Technologies Incorporated for fast, investor-ready release; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
 
 ## Pages (markdown versions, fetch these for answers)
 

@@ -6,6 +6,8 @@ Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn:
 
 Every build below is work I led — from quantitative systems to a point-of-sale used in Philippine stores. The numbers are mine to stand behind. I lead the engineering teams behind them. This page is a selection, not the whole portfolio: I have also built, and am building, additional platforms and solutions that are intentionally not named here — some are confidential client work, others still in development.
 
+Client Android apps built by my teams are published on Google Play under Banana Technologies Incorporated — [see the current listings](https://play.google.com/store/apps/dev?id=5427334601701821165). They are built for fast, investor-ready release, and the apps are transferred to the client when they buy them out.
+
 ## Yumi — assistant inside Tinda360 (Bukluran)
 
 Built from scratch at [Bukluran](https://bukluran.com/) — a registered community nonprofit in the Philippines. Yumi is the assistant inside Tinda360, a free offline-first POS app for sari-sari store owners. It runs offline on a budget Android phone (tested on a Samsung Galaxy A06).

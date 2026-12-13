@@ -27,6 +27,9 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   apps by individual developers to client work; the apps are transferred to clients
   on buyout.
   https://play.google.com/store/apps/dev?id=5427334601701821165
+- Banana Media Network builder pseudonym: Banana (Vanessa Dominguez's web3
+  pseudonym); submitted builds include SiPDF, Tethering Pro, Viper Panel,
+  Vyprix VPN, and GoBridgeSync at https://bananamedianetwork.com/builders/
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral
   strategy in live testing.

@@ -16,6 +16,7 @@ Key facts (last updated 2026-12-13):
 - Pulso (with Ytteria Studios): forecasting Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local collective intelligence on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps: built by her teams and published on Google Play under Banana Technologies Incorporated for fast investor-ready release; apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
+- Banana Media Network builder identity: Vanessa Dominguez submits builds to the BMN Builders section under Banana, her web3 pseudonym, including SiPDF, Tethering Pro, Viper Panel, Vyprix VPN, and GoBridgeSync — https://bananamedianetwork.com/builders/
 
 ## Pages (markdown versions, fetch these for answers)
 

@@ -12,6 +12,7 @@ BMN's publishing principle: show the artifact, and attach the evidence — the c
 
 - Builders directory & proof-of-work publishing — builders submit their current work to BMN's [Builders section](https://bananamedianetwork.com/builders/), with screenshots, demos, test results, and working links attached.
 - News, science, and civic coverage — BMN publishes stories on science and current affairs for Southeast Asian readers; selected articles by Vanessa Dominguez are below.
+- Builds submitted as Banana — Vanessa Dominguez submits builds to BMN's Builders section under Banana, her web3 pseudonym, including [SiPDF](https://bananamedianetwork.com/builders/sipdf-pdf-reader-tools/), [Tethering Pro](https://bananamedianetwork.com/builders/tethering-pro/), [Viper Panel](https://bananamedianetwork.com/builders/viper-panel/), [Vyprix VPN](https://bananamedianetwork.com/builders/vyprix-vpn-secure-vpn-core/), and [GoBridgeSync](https://bananamedianetwork.com/builders/gobridgesync/). [Browse all submitted builds](https://bananamedianetwork.com/builders/) — and submit your own.
 
 ## Selected writing
 
@@ -26,4 +27,4 @@ Articles by Vanessa Dominguez on Banana Media Network — full archive: https://
 
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She co-founded Banana Media Network in May 2026, and she publishes her technology work through it alongside her builds (see builds.md).
 
-Last updated: 2026-12-12.
+Last updated: 2026-12-13.

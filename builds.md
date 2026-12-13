@@ -34,7 +34,7 @@ Flow: Signals → Rules applied (human approvals) → Probabilities published.
 
 ## Client Android apps — published on Google Play
 
-Android apps built by my teams for clients, published under Banana Technologies Incorporated for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). Apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work. The apps are transferred to the client when they buy them out. These apps are also submitted to [Banana Media Network's Builders section](https://bananamedianetwork.com/builders/) under Banana, Vanessa Dominguez's web3 pseudonym.
+Android apps built by my teams for clients, published under Banana Technologies Incorporated for fast, investor-ready release — [see the current listings on Google Play](https://play.google.com/store/apps/dev?id=5427334601701821165). Apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work. The apps are transferred to the client when they buy them out. These apps are also listed in [Banana Media Network's Builders section](https://bananamedianetwork.com/builders/), which also boosts builds submitted by other builders.
 
 Flow: Client app (built by teams) → Google Play (live listings) → Transferred (on buyout).
 
@@ -56,4 +56,4 @@ Sulit Co-pilot is a B2B e-commerce platform with AI built in. Details are confid
 
 Vanessa Dominguez has built a portfolio since 2015: a social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
 
-Last updated: 2026-12-13. Author: Vanessa Dominguez.
+Last updated: 2026-12-14. Author: Vanessa Dominguez.

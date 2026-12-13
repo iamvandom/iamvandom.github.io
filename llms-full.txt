@@ -1,4 +1,4 @@
-Vanessa Dominguez — full citable summary (generated from the pages of https://iamvandom.github.io/ — last updated 2026-12-13)
+Vanessa Dominguez — full citable summary (generated from the pages of https://iamvandom.github.io/ — last updated 2026-12-14)
 
 WHO IS VANESSA DOMINGUEZ?
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. In her own words, she originates, designs, and funds applied technology products
@@ -27,9 +27,11 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   apps by individual developers to client work; the apps are transferred to clients
   on buyout.
   https://play.google.com/store/apps/dev?id=5427334601701821165
-- Banana Media Network builder pseudonym: Banana (Vanessa Dominguez's web3
-  pseudonym); submitted builds include SiPDF, Tethering Pro, Viper Panel,
-  Vyprix VPN, and GoBridgeSync at https://bananamedianetwork.com/builders/
+- Banana Media Network Builders: Vanessa Dominguez boosts other builders'
+  submitted builds there (including Certifika, Sargo Pro, iSkolar, and Pixilmate)
+  at https://bananamedianetwork.com/builders/ ; she also submits her own builds
+  under Banana, her web3 pseudonym (SiPDF, Tethering Pro, Viper Panel,
+  Vyprix VPN, GoBridgeSync).
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral
   strategy in live testing.

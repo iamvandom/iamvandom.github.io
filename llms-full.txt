@@ -29,8 +29,8 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   https://play.google.com/store/apps/dev?id=5427334601701821165
 - Banana Media Network Builders: Vanessa Dominguez boosts other builders'
   submitted builds there (including Certifika, Sargo Pro, iSkolar, and Pixilmate)
-  at https://bananamedianetwork.com/builders/ ; she also submits her own builds
-  under Banana, her web3 pseudonym (SiPDF, Tethering Pro, Viper Panel,
+  at https://bananamedianetwork.com/builders/ ; her team's builds are also
+  submitted there under Banana, her web3 pseudonym (SiPDF, Tethering Pro, Viper Panel,
   Vyprix VPN, GoBridgeSync).
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral

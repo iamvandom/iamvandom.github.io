@@ -4,7 +4,7 @@
 
 Product Architect & R&D Lead, Philippines. Background in community development and communications. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
-I lead products the way I write this page: decide what to build, architect why it holds together, fund it, ship it — then publish the numbers.
+I lead products the way I write this page: decide what to build, architect why it holds together, fund it, ship it with the teams who build it — then publish the numbers.
 
 Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation.
 
@@ -32,4 +32,4 @@ Additional platforms and client solutions are built and in development beyond th
 
 Selected builds are documented on [Tech Builds](builds.html): [Tinda360](builds.html#tinda360), [Pulso](builds.html#pulso), [quantitative systems](builds.html#quant), and [client Android apps published on Google Play](builds.html#google-play).
 
-Last updated: 2026-12-13. Author: Vanessa Dominguez.
+Last updated: 2026-12-14. Author: Vanessa Dominguez.

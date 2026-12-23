@@ -16,9 +16,9 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
 - Yumi (assistant inside Tinda360, built from scratch at Bukluran): offline
   assistant for sari-sari stores, held-out blind-tested, runs offline on a
   budget Android phone.
-- Pulso (with Ytteria Studios): forecasting Philippine events — typhoon
-  warnings, peso swings, regional headlines — hyper-local collective
-  intelligence on lightweight self-hosted infrastructure.
+- Pulso (with Ytteria Studios): collective intelligence for Philippine
+  events — typhoon warnings, peso swings, regional headlines — hyper-local
+  forecasting on lightweight self-hosted infrastructure.
   Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps (published on Google Play): built by her teams for fast,

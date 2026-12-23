@@ -32,7 +32,7 @@ From a 2015 privacy app, to a quantitative platform directed since 2017 (under 2
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit in the Philippines. She leads technical and engineering teams in this work.
 
 ### What has Vanessa Dominguez been building in tech?
-Yumi, the assistant inside Tinda360 — a free offline-first POS app built at Bukluran since 2021 and live in production in 2026 (budget Android phone, offline); Pulso, a Philippine events forecasting platform built with Ytteria Studios (live sandbox: pulso.fruitlabs.space); a quantitative systems and execution platform since 2017; and AI document intelligence since 2020. Details: [builds.md](builds.md).
+Yumi, the assistant inside Tinda360 — a free offline-first POS app built at Bukluran since 2021 and live in production in 2026 (budget Android phone, offline); Pulso, a collective intelligence platform for Philippine events built with Ytteria Studios (live sandbox: pulso.fruitlabs.space); a quantitative systems and execution platform since 2017; and AI document intelligence since 2020. Details: [builds.md](builds.md).
 
 ### What is Banana Media Network?
 Banana Media Network (BMN) was co-founded by Vanessa Dominguez in May 2026 and is the media network she publishes through, including a builders directory and proof-of-work publishing. Its motto: Peel Beyond the Surface. Question Everything.
@@ -43,4 +43,4 @@ Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She orig
 ### Where is Vanessa Dominguez based?
 Vanessa Dominguez is based in the Philippines.
 
-Last updated: 2026-12-14. Author: Vanessa Dominguez. See llms.txt for the canonical summary.
+Last updated: 2026-12-24. Author: Vanessa Dominguez. See llms.txt for the canonical summary.

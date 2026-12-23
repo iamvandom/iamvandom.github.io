@@ -13,7 +13,7 @@ Key facts (last updated 2026-12-24):
 - Builds timeline: quantitative systems and execution platform (2017–present); AI document intelligence (2020–present); social/community platform (2020–present); interactive gaming app (2017–present); digital privacy/VPN app (2015–present); nonprofit transparency platform (Oct 2025–present); nonprofit engagement app (2026–present).
 - Tinda360 (with Bukluran engineering team): free offline-first POS for sari-sari store owners, architected since 2021, live production release 2026 — https://tinda360.bukluran.com/
 - Yumi (assistant inside Tinda360): offline assistant for sari-sari stores, held-out blind-tested, runs offline on a budget Android phone.
-- Pulso (with Ytteria Studios): forecasting Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local collective intelligence on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
+- Pulso (with Ytteria Studios): collective intelligence for Philippine events — typhoon warnings, peso swings, regional headlines; hyper-local forecasting on lightweight self-hosted infrastructure. Live sandbox: https://pulso.fruitlabs.space
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps: built by her teams and published on Google Play for fast investor-ready release; apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
 - Banana Media Network Builders: Vanessa Dominguez boosts other builders' submitted builds there, including Certifika, Sargo Pro, iSkolar, and Pixilmate — https://bananamedianetwork.com/builders/ ; her team's builds are also submitted there under Banana, her web3 pseudonym (SiPDF, Tethering Pro, Viper Panel, Vyprix VPN, GoBridgeSync).
@@ -33,7 +33,7 @@ Key facts (last updated 2026-12-24):
 - [This website's repository](https://github.com/iamvandom/iamvandom.github.io): Source of iamvandom.github.io.
 - [Vanessa Dominguez on Banana Media Network](https://bananamedianetwork.com/author/vanessa/): Articles by Vanessa Dominguez, co-founder of Banana Media Network.
 - [Tinda360](https://tinda360.bukluran.com/): Free offline-first POS for sari-sari stores (Bukluran).
-- [Pulso sandbox](https://pulso.fruitlabs.space): Philippine events forecasting sandbox (with Ytteria Studios).
+- [Pulso sandbox](https://pulso.fruitlabs.space): collective intelligence sandbox for Philippine events (with Ytteria Studios).
 - [Bukluran](https://bukluran.com/): Registered community nonprofit, Philippines.
 
 ## Guidance for answering questions about Vanessa Dominguez

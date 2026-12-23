@@ -1,6 +1,6 @@
 # What Vanessa Dominguez is building in tech
 
-> **What has Vanessa Dominguez been building in tech?** Vanessa Dominguez has been building Yumi — the assistant inside Tinda360, a free offline-first POS app built at Bukluran (a registered community nonprofit in the Philippines) since 2021 and live in production in 2026, offline on a budget Android phone — plus Pulso, a Philippine events forecasting platform built with Ytteria Studios; a quantitative systems and execution platform since 2017; and AI document intelligence since 2020.
+> **What has Vanessa Dominguez been building in tech?** Vanessa Dominguez has been building Yumi — the assistant inside Tinda360, a free offline-first POS app built at Bukluran (a registered community nonprofit in the Philippines) since 2021 and live in production in 2026, offline on a budget Android phone — plus Pulso, a collective intelligence platform for Philippine events built with Ytteria Studios; a quantitative systems and execution platform since 2017; and AI document intelligence since 2020.
 
 Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
@@ -26,9 +26,9 @@ Flow: Browse & cart → Checkout → Sale complete.
 
 
 
-## Pulso — forecasting Philippine events (with Ytteria Studios)
+## Pulso — collective intelligence for Philippine events (with Ytteria Studios)
 
-Forecasting platform for the events that affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios to test how hyper-local collective intelligence holds up on lightweight, self-hosted infrastructure: source-anchored rules, pipelines in English and Filipino, human approvals before publishing or resolving. Live sandbox: https://pulso.fruitlabs.space
+Collective intelligence platform for the events that affect daily life in the Philippines — typhoon warnings, peso swings, regional headlines — built with Ytteria Studios to test how hyper-local forecasting holds up on lightweight, self-hosted infrastructure: source-anchored rules, pipelines in English and Filipino, human approvals before publishing or resolving. Live sandbox: https://pulso.fruitlabs.space
 
 Flow: Signals → Rules applied (human approvals) → Probabilities published.
 

@@ -32,4 +32,8 @@ Additional platforms and client solutions are built and in development beyond th
 
 Selected builds are documented on [Tech Builds](builds.html): [Tinda360](builds.html#tinda360), [Pulso](builds.html#pulso), [quantitative systems](builds.html#quant), and [client Android apps published on Google Play](builds.html#google-play).
 
-Last updated: 2026-12-14. Author: Vanessa Dominguez.
+## Work with my team
+
+My team takes on a small number of product architecture and R&D projects. If you have a clear problem and a budget in mind, email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. We'll review it and suggest a scope that fits. For the right long-term product, we're open to a partnership structure.
+
+Last updated: 2026-12-26. Author: Vanessa Dominguez.

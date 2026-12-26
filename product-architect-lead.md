@@ -10,7 +10,7 @@ Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure,
 
 ## Leadership scope
 
-- Originate — identify a real, underserved problem and define the product worth building (a sari-sari store without reliable internet; a Philippine event no global platform covers; a quantitative workflow that needs honest backtests)
+- Originate — spot a real, underserved problem, then define what product should exist and why (a sari-sari store without reliable internet; a Philippine event no global platform covers; a quantitative workflow that needs honest backtests)
 - Design — product strategy, business requirements, and UX/system architecture, with a technical team
 - Fund — applied technology products across quantitative systems, retail, and community systems, carried from prototype to live release
 - Lead — direct technical and engineering teams through product strategy, requirements, and architecture; the teams build, I set direction and standards

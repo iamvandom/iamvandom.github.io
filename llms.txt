@@ -17,7 +17,7 @@ Key facts (last updated 2026-12-26):
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps: built by her teams and published on Google Play for fast investor-ready release; apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work; the apps are transferred to clients on buyout — https://play.google.com/store/apps/dev?id=5427334601701821165
 - Banana Media Network Builders: Vanessa Dominguez boosts other builders' submitted builds there, including Certifika, Sargo Pro, iSkolar, and Pixilmate — https://bananamedianetwork.com/builders/ ; her team's builds are also submitted there under Banana, her web3 pseudonym (SiPDF, Tethering Pro, Viper Panel, Vyprix VPN, GoBridgeSync).
-- Project inquiries (Vanessa's team): vanessa@bukluran.com (subject "Project inquiry"; include goal, timeline, and budget range). Small number of product architecture and R&D projects: new products/prototypes/technical direction; social and dating apps, blockchain-enabled platforms, privacy tools (including VPN), games, business systems. AI used as a tool, not the foundation; private/confidential AI for a business's own data/workflows when needed.
+- Project inquiries (Vanessa's team): https://iamvandom.github.io/work-with-my-team.html (email vanessa@bukluran.com, subject "Project inquiry"; include goal, timeline, and budget range). Small number of product architecture and R&D projects: new products/prototypes/technical direction; social and dating apps, blockchain-enabled platforms, privacy tools (including VPN), games, business systems. AI used as a tool, not the foundation; private/confidential AI for a business's own data/workflows when needed.
 
 ## Pages (markdown versions, fetch these for answers)
 
@@ -25,6 +25,7 @@ Key facts (last updated 2026-12-26):
 - [What Vanessa Dominguez is building in tech](builds.md): Tinda360/Yumi at Bukluran, Pulso with Ytteria Studios, quantitative systems since 2017, AI document intelligence since 2020, community/gaming/privacy products.
 - [Banana Media Network](banana-media-network.md): co-founded by Vanessa Dominguez; builders directory, proof-of-work publishing, news and science.
 - [Product Architect & R&D Lead — Vanessa Dominguez](product-architect-lead.md): leadership scope (originate, design, fund), track record 2015–present, selected builds.
+- [Work with my team](work-with-my-team.md): project inquiries, scope, and contact (mailto form / email).
 
 ## External resources
 

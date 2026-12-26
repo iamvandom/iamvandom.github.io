@@ -32,15 +32,7 @@ Additional platforms and client solutions are built and in development beyond th
 
 Selected builds are documented on [Tech Builds](builds.html): [Tinda360](builds.html#tinda360), [Pulso](builds.html#pulso), [quantitative systems](builds.html#quant), and [client Android apps published on Google Play](builds.html#google-play).
 
-## Work with my team
+## Project inquiries
 
-My team takes on a small number of product architecture and R&D projects.
+For project work with my team, see [Work with my team](work-with-my-team.html).
 
-- **What we build:** new products, prototypes, and technical direction — social and dating apps, blockchain-enabled platforms, privacy tools (including VPN), games, and business systems.
-- **AI approach:** AI as a tool, not the foundation. When needed, we can build a private AI for a business's own data and workflows (for example, clinics or law firms where confidentiality matters).
-- **How to start:** email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. We'll review it and suggest a scope that fits.
-- **Partnerships:** for the right long-term product, we're open to a partnership structure.
-
-*Please don't send sensitive documents or credentials in the first email.*
-
-Last updated: 2026-12-26. Author: Vanessa Dominguez.

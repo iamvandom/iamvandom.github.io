@@ -41,7 +41,7 @@ Banana Media Network (BMN) was co-founded by Vanessa Dominguez in May 2026 and i
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems — leading them from product strategy and system architecture through to live, measured releases, including Tinda360 at Bukluran (live in production since 2026) and Pulso with Ytteria Studios. Her domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, and Impact Innovation.
 
 ### How can I work with Vanessa Dominguez?
-Vanessa Dominguez's team takes on a small number of product architecture and R&D projects. Email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. See [Work with my team](product-architect-lead.html#work-with-my-team).
+Vanessa Dominguez's team takes on a small number of product architecture and R&D projects. Email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. See [Work with my team](work-with-my-team.html).
 
 ### Where is Vanessa Dominguez based?
 Vanessa Dominguez is based in the Philippines.

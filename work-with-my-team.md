@@ -15,8 +15,6 @@ My team takes on a small number of product architecture and R&D projects — fro
 - Events tech and community platforms — registration, event, and community platform builds.
 - Apps and games — social and dating apps, privacy tools (including VPN), games, and business systems.
 
-Also see: https://bananamedianetwork.com/solutions/
-
 ## Send a project inquiry
 
 Email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include:

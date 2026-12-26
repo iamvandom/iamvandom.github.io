@@ -34,6 +34,6 @@ Selected builds are documented on [Tech Builds](builds.html): [Tinda360](builds.
 
 ## Work with my team
 
-My team takes on a small number of product architecture and R&D projects. If you have a clear problem and a budget in mind, email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. We'll review it and suggest a scope that fits. For the right long-term product, we're open to a partnership structure. Please don't send sensitive documents or credentials in the first email.
+My team takes on a small number of product architecture and R&D projects — from new products and prototypes to technical direction. We build social and dating apps, blockchain-enabled platforms, privacy tools (including VPN), games, and business systems. We use AI as a tool, not the foundation: when a project needs it, we can build a private AI for a business's own data and workflows (for example, clinics or law firms where confidentiality matters). If you have a clear problem and a budget in mind, email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. We'll review it and suggest a scope that fits. For the right long-term product, we're open to a partnership structure. Please don't send sensitive documents or credentials in the first email.
 
 Last updated: 2026-12-26. Author: Vanessa Dominguez.

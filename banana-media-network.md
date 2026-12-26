@@ -12,7 +12,7 @@ BMN's publishing principle: show the artifact, and attach the evidence — the c
 
 - Builders directory & proof-of-work publishing — builders submit their current work to BMN's [Builders section](https://bananamedianetwork.com/builders/), with screenshots, demos, test results, and working links attached.
 - News, science, and civic coverage — BMN publishes stories on science and current affairs for Southeast Asian readers; selected articles by Vanessa Dominguez are below.
-- Boosting other builders ? Vanessa Dominguez uses the Builders section to spotlight other builders' proof-of-work across Southeast Asia (and also submits her team's builds under Banana, her web3 pseudonym). [Browse builds or submit your own](https://bananamedianetwork.com/builders/).
+- A live platform built and run by the team ? BMN itself is a working media and community platform (news, builders, events, jobs, and BMN Space) built and run by the same team behind Vanessa Dominguez's work.
 
 ## Selected writing
 

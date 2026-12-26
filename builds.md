@@ -4,7 +4,7 @@
 
 Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
-Every build below is work I led — from quantitative systems to a point-of-sale used in Philippine stores. I stand behind the numbers. I lead the engineering teams behind them. This page is a selection, not the whole portfolio: I have also built, and am building, additional platforms and solutions that are intentionally not named here — some are confidential client work, others still in development.
+Work I led - from quantitative systems to a point-of-sale used in Philippine stores. I stand behind the numbers. This is a selection; other confidential or in-development platforms are intentionally unnamed.
 
 ## Yumi — assistant inside Tinda360 (Bukluran)
 

@@ -4,7 +4,7 @@ Quant Systems · Collective Intelligence · Web3 · AI · Media Infrastructure �
 
 I am a Product Architect & R&D Lead with a background in community development and communications. I originate, design, and fund applied technology products — and I have been building them since 2015, from quantitative systems to retail technology that helps sari-sari store owners every day.
 
-> **Who is Vanessa Dominguez?** Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines, who originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network and builds with Bukluran, a registered community nonprofit. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
+> **Who is Vanessa Dominguez?** Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines, who originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems. She co-founded Banana Media Network, leads the tech team behind NEN Digital, and builds with Bukluran, a registered community nonprofit. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
 - LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 - Location: Philippines

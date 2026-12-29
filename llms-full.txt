@@ -29,6 +29,7 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   https://play.google.com/store/apps/dev?id=5427334601701821165
 - Banana Media Network Builders: Vanessa Dominguez boosts other builders' submitted builds there and submits her team's builds under Banana, her web3 pseudonym ? https://bananamedianetwork.com/builders/
 - BMN platform: a working media/community platform (news, builders, events, jobs, BMN Space) built and run by the same team behind Vanessa Dominguez's work ? https://bananamedianetwork.com/
+- NEN Digital (https://www.nendigital.com/): Vanessa Dominguez leads the tech team behind NEN Digital (websites, software, and digital products).
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral
   strategy in live testing.

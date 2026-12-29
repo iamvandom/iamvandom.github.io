@@ -6,7 +6,7 @@ Vanessa Dominguez: Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa
 
 ## Proof of work, not promises
 
-BMN's publishing principle: show the artifact, and attach the evidence — the chart, the test score, the screenshot — to the claim. It is how a small team earns credibility in public: A strong blind-test result beats a hundred adjectives.
+BMN's BMN follows the same rule as Vanessa Dominguez's own work: show the artifact, then show the evidence (the chart, the test score, the screenshot). That's how a small team earns credibility in public: a strong blind-test result beats a hundred adjectives.
 
 ## How BMN connects to the work
 

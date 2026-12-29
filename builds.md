@@ -4,7 +4,7 @@
 
 Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
-Work I led - from quantitative systems to a point-of-sale used in Philippine stores. I stand behind the numbers. This is a selection; other confidential or in-development platforms are intentionally unnamed.
+Work I led, from quantitative systems to a point-of-sale used in Philippine stores. The numbers are public where they can be. This is a selection; some work is confidential or still in development.
 
 ## Yumi — assistant inside Tinda360 (Bukluran)
 
@@ -34,7 +34,7 @@ Flow: Signals → Rules applied (human approvals) → Probabilities published.
 
 ## Client Android apps — published on Google Play
 
-Android apps built by my teams for clients, shipped on Google Play for fast, investor-ready release — [see the current listings](https://play.google.com/store/apps/dev?id=5427334601701821165). Apps have been published through this developer account since 2011, from experimental personal apps by individual developers to client work. The apps are transferred to the client when they buy them out. These apps are also listed in [Banana Media Network's Builders section](https://bananamedianetwork.com/builders/), which also boosts builds submitted by other builders.
+Android apps built by my teams for clients, shipped on Google Play for fast, investor-ready release — [see the current listings](https://play.google.com/store/apps/dev?id=5427334601701821165). This developer account has published apps since 2011, from early personal experiments by individual developers to client work. When a client buys an app out, it is transferred to them. These apps are also listed in [BMN's Builders section](https://bananamedianetwork.com/builders/).
 
 Flow: Client app (built by teams) → Google Play (live listings) → Transferred (on buyout).
 

@@ -124,7 +124,7 @@ details[open ] summary::after{content:"–"}
 /* ---------- Footer: black, centred, uppercase ---------- */
 footer.site{background:var(--navy);color:#fff;margin-top:64px}
 footer.site .wrap{padding-top:44px;padding-bottom:40px;text-align:center}
-.footer-name{font-family:var(--serif);font-size:clamp(1.4rem,3.4vw,1.9rem);
+.footer-name{font-family:var(--serif);font-size:clamp(1.8rem,4.2vw,2.4rem);
   letter-spacing:.14em;text-transform:uppercase;margin:0;color:#fff}
 .footer-title{font-size:.78rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;
   color:#d6bc7e;margin:12px auto 0}

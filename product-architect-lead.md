@@ -4,9 +4,7 @@
 
 Product Architect & R&D Lead, Philippines. Background in community development and communications. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
-I lead products the way I write this page: decide what to build, architect why it holds together, fund it, ship it with the teams who build it — then publish the numbers.
-
-She also leads the tech team behind [NEN Digital](https://www.nendigital.com/), building websites, software, and digital products.
+I lead products the way I write this page: decide what to build, architect why it holds together, fund it, ship it with the teams who build it — then publish the numbers. I also lead the tech team behind [NEN Digital](https://www.nendigital.com/), building websites, software, and digital products.
 
 Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation.
 

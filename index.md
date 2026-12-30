@@ -1,6 +1,6 @@
 # Vanessa Dominguez — Product Architect & R&D Lead, Philippines
 
-Quant Systems · Collective Intelligence · Web3 · AI · Media Infrastructure · Impact Innovation
+Quant Systems · Collective Intelligence · Blockchain · AI · Media Infrastructure · Impact Innovation
 
 I am a Product Architect & R&D Lead with a background in community development and communications. I originate, design, and fund applied technology products — and I have been building them since 2015, from quantitative systems to retail technology that helps sari-sari store owners every day.
 
@@ -38,7 +38,7 @@ Yumi, the assistant inside Tinda360 — a free offline-first POS app built at Bu
 Banana Media Network (BMN) was co-founded by Vanessa Dominguez in May 2026 and is the media network she publishes through, including a builders directory and proof-of-work publishing. Its motto: Peel Beyond the Surface. Question Everything.
 
 ### What does Vanessa Dominguez do as a Product Architect & R&D Lead?
-Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems — leading them from product strategy and system architecture through to live, measured releases, including Tinda360 at Bukluran (live in production since 2026) and Pulso with Ytteria Studios. Her domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, and Impact Innovation.
+Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. She originates, designs, and funds applied technology products across quantitative systems, retail technology, and nonprofit community systems — leading them from product strategy and system architecture through to live, measured releases, including Tinda360 at Bukluran (live in production since 2026) and Pulso with Ytteria Studios. Her domains: Quant Systems, Collective Intelligence, Blockchain, AI, Media Infrastructure, and Impact Innovation.
 
 ### How can I work with Vanessa Dominguez?
 Vanessa Dominguez's team takes on a small number of product architecture and R&D projects. Email [vanessa@bukluran.com](mailto:vanessa@bukluran.com) with the subject "Project inquiry" and include your goal, timeline, and budget range. See [Work with my team](work-with-my-team.html).

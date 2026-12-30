@@ -6,7 +6,7 @@ Product Architect & R&D Lead, Philippines. Background in community development a
 
 I decide what to build, shape the architecture, fund it, and work with the teams who ship it. Then I publish the numbers. I also lead the tech team behind [NEN Digital](https://www.nendigital.com/), building websites, software, and digital products.
 
-Domains: Quant Systems, Collective Intelligence, Web3, AI, Media Infrastructure, & Impact Innovation.
+Domains: Quant Systems, Collective Intelligence, Blockchain, AI, Media Infrastructure, & Impact Innovation.
 
 ## Leadership scope
 

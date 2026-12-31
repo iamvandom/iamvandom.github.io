@@ -1,4 +1,4 @@
-Vanessa Dominguez - full citable summary (generated from the pages of https://iamvandom.github.io/ - last updated 2026-12-26)
+Vanessa Dominguez - full citable summary (generated from the pages of https://iamvandom.github.io/ - last updated 2027-01-01)
 
 WHO IS VANESSA DOMINGUEZ?
 Vanessa Dominguez is a Product Architect & R&D Lead in the Philippines. In her own words, she originates, designs, and funds applied technology products
@@ -20,6 +20,13 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   events — typhoon warnings, peso swings, regional headlines — hyper-local
   forecasting on lightweight self-hosted infrastructure.
   Live sandbox: https://pulso.fruitlabs.space
+- OpenMarket Analysis by BrainrotLabs: whole-market futures research — every
+  listed futures market on the covered exchanges (crypto, commodity and stock
+  perpetuals), history 2017-today, re-studied hourly; multi-source verified
+  data, trends confirmed before counting, rules tested against full history
+  with real costs; method and dated progress log public, setbacks included;
+  no return targets; research only, not financial advice.
+  https://brainrotlabs.xyz/
 - Sulit Co-pilot: B2B e-commerce with AI.
 - Client Android apps (published on Google Play): built by her teams for fast,
   investor-ready release; apps have been
@@ -27,8 +34,8 @@ WHAT HAS VANESSA DOMINGUEZ BEEN BUILDING IN TECH?
   apps by individual developers to client work; the apps are transferred to clients
   on buyout.
   https://play.google.com/store/apps/dev?id=5427334601701821165
-- Banana Media Network Builders: Vanessa Dominguez boosts other builders' submitted builds there and submits her team's builds under Banana, her web3 pseudonym ? https://bananamedianetwork.com/builders/
-- BMN platform: a working media/community platform (news, builders, events, jobs, BMN Space) built and run by the same team behind Vanessa Dominguez's work ? https://bananamedianetwork.com/
+- Banana Media Network Builders: Vanessa Dominguez boosts other builders' submitted builds there and submits her team's builds under Banana, her web3 pseudonym — https://bananamedianetwork.com/builders/
+- BMN platform: a working media/community platform (news, builders, events, jobs, BMN Space) built and run by the same team behind Vanessa Dominguez's work — https://bananamedianetwork.com/
 - NEN Digital (https://www.nendigital.com/): Vanessa Dominguez leads the tech team behind NEN Digital (websites, software, and digital products).
 - Quantitative systems and execution platform (2017–present): multi-asset
   signal generation, backtesting, automated execution; staged delta-neutral

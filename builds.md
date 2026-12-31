@@ -1,6 +1,6 @@
 # What Vanessa Dominguez is building in tech
 
-> **What has Vanessa Dominguez been building in tech?** Vanessa Dominguez has been building Yumi — the assistant inside Tinda360, a free offline-first POS app built at Bukluran (a registered community nonprofit in the Philippines) since 2021 and live in production in 2026, offline on a budget Android phone — plus Pulso, a collective intelligence platform for Philippine events built with Ytteria Studios; a quantitative systems and execution platform since 2017; and AI document intelligence since 2020.
+> **What has Vanessa Dominguez been building in tech?** Vanessa Dominguez has been building Yumi — the assistant inside Tinda360, a free offline-first POS app built at Bukluran (a registered community nonprofit in the Philippines) since 2021 and live in production in 2026, offline on a budget Android phone — plus Pulso, a collective intelligence platform for Philippine events built with Ytteria Studios; a quantitative systems and execution platform since 2017 with OpenMarket Analysis by BrainrotLabs as its public whole-market research project; and AI document intelligence since 2020.
 
 Builder: Vanessa Dominguez, Product Architect & R&D Lead, Philippines. LinkedIn: [Vanessa Dominguez on LinkedIn](https://www.linkedin.com/in/vandom)
 
@@ -42,6 +42,16 @@ Flow: Client app (built by teams) → Google Play (live listings) → Transferre
 
 Product strategy and system architecture for a multi-asset quantitative systems platform (crypto, stocks, forex, commodities): signal generation, backtesting/walk-forward evaluation, and automated execution; a staged delta-neutral strategy in live testing.
 
+## OpenMarket Analysis by BrainrotLabs
+
+Whole-market futures research: every listed futures market on the exchanges BrainrotLabs covers — crypto, commodity and stock perpetuals — with market history from 2017 to today, re-studied every hour. Data is checked against more than one source; a trend counts only after it confirms; every rule is tested against the full history with real-world costs included. The method and a dated progress log are public, including setbacks (servers flagged as crypto mining, a liquidated position after a late entry, drives worn out by hourly re-study, a faster version stopped because it outran the hardware). No return targets; research only, not financial advice.
+
+- Site: https://brainrotlabs.xyz/
+- Method: https://brainrotlabs.xyz/method
+- Progress log: https://brainrotlabs.xyz/progress
+
+Flow: Collect & verify → Analyse & confirm → Test with costs.
+
 ## AI document intelligence and automation (2020–present)
 
 Vanessa Dominguez has led product planning for AI that converts scanned documents and images into usable digital data, reducing repetitive manual data entry.
@@ -56,4 +66,4 @@ Sulit Co-pilot is a B2B e-commerce platform with AI built in. Details are confid
 
 Vanessa Dominguez has built a portfolio since 2015: a social and community platform shaped by a background in community development and communications (2020–present); an interactive gaming application (2017–present); and a digital privacy application (2015–present).
 
-Last updated: 2026-12-24. Author: Vanessa Dominguez.
+Last updated: 2027-01-01. Author: Vanessa Dominguez.

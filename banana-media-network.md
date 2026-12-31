@@ -12,7 +12,7 @@ BMN's BMN follows the same rule as Vanessa Dominguez's own work: show the artifa
 
 - Builders directory & proof-of-work publishing — builders submit their current work to BMN's [Builders section](https://bananamedianetwork.com/builders/), with screenshots, demos, test results, and working links attached.
 - News, science, and civic coverage — BMN publishes stories on science and current affairs for Southeast Asian readers; selected articles by Vanessa Dominguez are below.
-- A live platform built and run by the team ? BMN itself is a working media and community platform (news, builders, events, jobs, and BMN Space) built and run by the same team behind Vanessa Dominguez's work.
+- A live platform built and run by the team — BMN itself is a working media and community platform (news, builders, events, jobs, and BMN Space) built and run by the same team behind Vanessa Dominguez's work.
 
 ## Selected writing
 

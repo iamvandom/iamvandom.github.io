@@ -13,7 +13,7 @@ including Tinda360 and Yumi.
 ## Pages
 
 1. [LinkedIn](https://www.linkedin.com/in/vandom) — primary profile
-2. [What Vanessa Dominguez is building in tech](builds.html) — Yumi, Sulit Co-pilot, Pulso, Tinda360
+2. [What Vanessa Dominguez is building in tech](builds.html) — Yumi, Tinda360, Pulso, OpenMarket Analysis, Sulit Co-pilot
 3. [Banana Media Network](banana-media-network.html) — co-founded by Vanessa Dominguez; builders directory / proof of work
 4. [Product Architect & R&D Lead](product-architect-lead.html) — profile, leadership scope, and track record
 

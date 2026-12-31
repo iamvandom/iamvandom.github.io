@@ -17,6 +17,7 @@ Flow: Conversation → Model drafts → App records (confirms, then writes).
 - Eval hygiene: a near-duplicate filter once inflated a held-out score. Honest tests are non-negotiable.
 - Design rule: the model plans; the app runs the store (app handles names, arithmetic, confirmations, and undo)
 - Honest limits: still struggles with two tools in one message late in a long chat, and with price what-if questions
+- Research paper (29 December 2026): https://tinda360.bukluran.com/research — architecture, training data and blind-test methodology; the same page covers the shipped assistant and the next checkpoint
 
 ## Tinda360 — POS and business operations platform (Bukluran)
 

@@ -78,21 +78,18 @@
   </svg>
 
     <table>
-      <thead>
-        <tr><th scope="col">Result</th><th scope="col">In the app today</th><th scope="col">Next checkpoint · next release</th></tr>
-      </thead>
       <tbody>
-        <tr><th scope="row">Blind test (900 cases)</th><td>788/900 — clearing 113/150 on all six tests</td><td><strong>816/900</strong></td></tr>
-        <tr><th scope="row">Whole-conversation stress (739 turns)</th><td>613/739</td><td><strong>658/739</strong></td></tr>
-        <tr><th scope="row">Several requests in one message (250 cases)</th><td>Not measured</td><td>194/250</td></tr>
-        <tr><th scope="row">Phone engine vs reference engine</th><td>233/233 cases</td><td>—</td></tr>
+        <tr><th scope="row">Blind test</th><td><strong>816/900</strong> on the private held-out blind test</td></tr>
+        <tr><th scope="row">Whole-conversation stress</th><td><strong>658/739</strong> turns right in whole-session stress tests</td></tr>
+        <tr><th scope="row">Several requests in one message</th><td><strong>194/250</strong> cases</td></tr>
+        <tr><th scope="row">Model</th><td>4.99M parameters, trained from scratch · 53 store tools · 5.5 MB 8-bit file</td></tr>
+        <tr><th scope="row">Speed on the Samsung Galaxy A06</th><td>About 76–117 word-pieces/s in ordinary use — observed in the app, not a controlled benchmark</td></tr>
       </tbody>
     </table>
-    <p>The downloadable app carries the 34.8M-parameter looped mixture-of-experts Yumi (13.5M active per token, 39 store tools, 37.5 MB file, about 21 word-pieces/s on the Samsung Galaxy A06). The next checkpoint is a 4.99M-parameter dense model with 53 store tools and a 5.5 MB file, running about 76–117 word-pieces/s in ordinary phone use; the speed figures are observed in use, not a controlled benchmark. The next-checkpoint scores are from the research paper and are not yet in the downloadable release.</p>
     <p>Design rule: <em>the model plans; the app runs the store.</em> The app — not a small model —
     does arithmetic, fills names, and asks &ldquo;Sigurado po ba?&rdquo; before writing anything.
     Every change is undoable.</p>
-    <p>The full research paper is public: <a href="https://tinda360.bukluran.com/research"><em>Yumi: A Small, Offline Store Assistant That Speaks the Owner&rsquo;s Language</em></a> (29 December 2026) — architecture, training data, blind-test method, and results for both the shipped assistant and the next checkpoint.</p>
+    <p>The full research paper is public: <a href="https://tinda360.bukluran.com/research"><em>Yumi: A Small, Offline Store Assistant That Speaks the Owner&rsquo;s Language</em></a> (29 December 2026) — architecture, training data, blind-test method, and the full results history.</p>
   </article>
 
 <article id="tinda360" class="card">

@@ -12,13 +12,12 @@ Built from scratch at [Bukluran](https://bukluran.com/) — a registered communi
 
 Flow: Conversation → Model drafts → App records (confirms, then writes).
 
-- Results in the app today (34.8M Looped MoE, 13.5M active, 39 tools, 37.5 MB, ~21 word-pieces/s on Galaxy A06): blind test 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress 613/739 turns (83%); phone engine matches the reference engine on 233/233 cases
-- Results for the next checkpoint / next release (4.99M dense, 53 tools, 5.5 MB, ~76–117 word-pieces/s in ordinary use): blind test 816/900 (90.7%); whole-conversation stress 658/739 (89.0%); several requests in one message 194/250 (77.6%). Not yet in the downloadable app — the app today carries the earlier assistant; speeds are observed in use, not a controlled benchmark
+- Current results: blind test 816/900 (90.7%); whole-conversation stress 658/739 turns (89.0%); several requests in one message 194/250 (77.6%). Model: 4.99M parameters trained from scratch, 53 store tools, 5.5 MB 8-bit file; about 76–117 word-pieces/s on a Samsung Galaxy A06 in ordinary use (observed in the app, not a controlled benchmark). Earlier checkpoints (788/900, 613/739, 233/233 engine match) are documented in the research paper's history
 - Lessons: the gap wasn't model size — it was mismatches between training and the real app; hand-written data fixed more than any model-size bump
 - Eval hygiene: a near-duplicate filter once inflated a held-out score. Honest tests are non-negotiable.
 - Design rule: the model plans; the app runs the store (app handles names, arithmetic, confirmations, and undo)
 - Honest limits: still struggles with two tools in one message late in a long chat, and with price what-if questions
-- Research paper (29 December 2026): https://tinda360.bukluran.com/research — architecture, training data and blind-test methodology; the same page covers the shipped assistant and the next checkpoint
+- Research paper (29 December 2026): https://tinda360.bukluran.com/research — architecture, training data, blind-test methodology and full results history
 
 ## Tinda360 — POS and business operations platform (Bukluran)
 

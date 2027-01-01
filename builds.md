@@ -12,7 +12,8 @@ Built from scratch at [Bukluran](https://bukluran.com/) — a registered communi
 
 Flow: Conversation → Model drafts → App records (confirms, then writes).
 
-- Blind test: 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress set: 613/739 turns (83%)
+- Results in the app today (34.8M Looped MoE, 13.5M active, 39 tools, 37.5 MB, ~21 word-pieces/s on Galaxy A06): blind test 788/900 (87.6%, clearing 113/150 on all six tests); whole-conversation stress 613/739 turns (83%); phone engine matches the reference engine on 233/233 cases
+- Results for the next checkpoint / next release (4.99M dense, 53 tools, 5.5 MB, ~76–117 word-pieces/s in ordinary use): blind test 816/900 (90.7%); whole-conversation stress 658/739 (89.0%); several requests in one message 194/250 (77.6%). Not yet in the downloadable app — the app today carries the earlier assistant; speeds are observed in use, not a controlled benchmark
 - Lessons: the gap wasn't model size — it was mismatches between training and the real app; hand-written data fixed more than any model-size bump
 - Eval hygiene: a near-duplicate filter once inflated a held-out score. Honest tests are non-negotiable.
 - Design rule: the model plans; the app runs the store (app handles names, arithmetic, confirmations, and undo)
